@@ -1,0 +1,10 @@
+{
+  "name": "signs",
+  "private": true,
+  "workspaces": ["apps/*", "server/*"],
+  "scripts": {
+    "ios": "yarn --cwd apps/mobile ios",
+    "android": "yarn --cwd apps/mobile android",
+    "dev:server": "node server/signaling/index.js"
+  }
+}

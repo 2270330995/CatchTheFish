@@ -1,0 +1,5 @@
+node_modules
+*.log
+ios/Pods
+android/.gradle
+android/app/build
